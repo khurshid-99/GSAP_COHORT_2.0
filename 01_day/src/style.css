@@ -1,0 +1,39 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #06050a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background: crimson;
+  border-radius: 10px;
+}
+.box_1 {
+  width: 200px;
+  height: 200px;
+  background: rgb(39, 197, 8);
+  border-radius: 10px;
+}
+.box_2 {
+  width: 200px;
+  height: 200px;
+  background: rgb(255, 22, 205);
+  border-radius: 10px;
+}
+.box_3 {
+  width: 200px;
+  height: 200px;
+  background: rgb(255, 75, 114);
+  border-radius: 10px;
+}
