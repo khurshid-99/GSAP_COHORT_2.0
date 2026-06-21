@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+body {
+  color: #fff;
+  background-color: #06070a;
+}
+main {
+  width: 100%;
+  height: 100%;
+}
+
+.section_1 {
+  width: 100%;
+  height: 100vh;
+  background: crimson;
+}
+.section_2 {
+  width: 100%;
+  height: 100vh;
+  background: rgb(31, 1, 39);
+  position: relative;
+}
+
+.section_2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.texts {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  font-size: 5rem;
+  text-transform: uppercase;
+}
